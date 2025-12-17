@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrisi Kucing – Catpedia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="main-nav">
+  <div class="nav-inner">
+    <div class="brand">Catpedia</div>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="ras.html">Ras Kucing</a></li>
+      <li><a href="perawatan.html">Perawatan</a></li>
+      <li><a href="nutrisi.html">Nutrisi</a></li>
+        <li class="nav-dropdown">
+        <a href="#" class="dropdown-toggle">Informasi ▾</a>
+        <ul class="dropdown-menu">
+            <li><a href="event.html">Event</a></li>
+            <li><a href="berita.html">Berita</a></li>
+        </ul>
+        </li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+
+
+<main class="nutrisi-container">
+
+    <section class="nutrisi-section fade-in">
+        <h2 class="nutrisi-title">Pentingnya Nutrisi yang Tepat</h2>
+        <p class="nutrisi-text">
+            Kucing membutuhkan nutrisi seimbang seperti protein, lemak, vitamin, dan mineral agar tetap sehat. 
+            Setiap usia kucing memiliki kebutuhan makanan yang berbeda.
+        </p>
+
+        <p class="nutrisi-text">
+            Referensi nutrisi lengkap:<br>
+            <a href="https://www.royalcanin.com" target="_blank" class="nutrisi-link">
+                Royal Canin – Cat Nutrition
+            </a>
+        </p>
+    </section>
+
+    <section class="nutrisi-section fade-in nutrisi-highlight">
+  <div class="nutrisi-highlight-grid">
+    <div class="highlight-card">
+      🥩 <strong>Protein Tinggi</strong>
+      <span>Penting untuk otot & energi kucing</span>
+    </div>
+    <div class="highlight-card">
+      💧 <strong>Kadar Air</strong>
+      <span>Mencegah dehidrasi & gangguan ginjal</span>
+    </div>
+    <div class="highlight-card">
+      🦴 <strong>Mineral Seimbang</strong>
+      <span>Menjaga tulang & gigi</span>
+    </div>
+    <div class="highlight-card">
+      🧠 <strong>Vitamin</strong>
+      <span>Mendukung imun & otak</span>
+    </div>
+  </div>
+</section>
+
+<section class="nutrisi-section fade-in">
+  <h2 class="nutrisi-title">Jenis Makanan yang Direkomendasikan</h2>
+  <p class="nutrisi-text nutrisi-subtext">
+    Setiap jenis makanan memiliki fungsi dan kelebihan masing-masing. Berikut perbandingannya:
+  </p>
+
+  <div class="nutrisi-table-wrapper">
+    <table class="nutrisi-table">
+      <thead>
+        <tr>
+          <th>Jenis</th>
+          <th>Manfaat Utama</th>
+          <th>Cocok Untuk</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>🥣 <strong>Dry Food</strong></td>
+          <td>Melatih kekuatan gigi, praktis & tahan lama</td>
+          <td>Kucing aktif & pemilik sibuk</td>
+        </tr>
+        <tr>
+          <td>🍗 <strong>Wet Food</strong></td>
+          <td>Kadar air tinggi, mudah dicerna</td>
+          <td>Kucing jarang minum</td>
+        </tr>
+        <tr>
+          <td>🥩 <strong>Raw Food</strong></td>
+          <td>Protein tinggi & alami</td>
+          <td>Kucing dewasa (konsultasi dokter)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+    <section class="nutrisi-section fade-in">
+        <h2 class="nutrisi-title">Konsultasi Nutrisi via WhatsApp</h2>
+        <p class="nutrisi-text">Silakan isi formulir di bawah untuk konsultasi. Setelah klik kirim, Anda akan diarahkan ke WhatsApp.</p>
+
+        <form id="formNutrisi" class="nutrisi-form">
+
+            <div class="form-group">
+                <label>Nama Anda:</label>
+                <input type="text" id="nama" placeholder="Nama lengkap">
+            </div>
+
+            <div class="form-group">
+                <label>Nama Kucing:</label>
+                <input type="text" id="namaKucing" placeholder="Nama kucing">
+            </div>
+
+            <div class="form-group">
+                <label>Usia Kucing (bulan):</label>
+                <input type="number" id="usia" placeholder="Usia dalam bulan">
+            </div>
+
+            <div class="form-group">
+                <label>Pertanyaan Anda:</label>
+                <textarea id="pesan" rows="4" placeholder="Tulis pertanyaan..."></textarea>
+            </div>
+
+            <button type="submit" class="nutrisi-btn">Kirim ke WhatsApp</button>
+
+        </form>
+        <p class="form-note">
+  📱 Pesan akan otomatis terbuka di WhatsApp setelah dikirim.
+</p>
+
+    </section>
+
+</main>
+
+    <button id="btnTop" class="home-btn-top">↑</button>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <h3>🐾 Catpedia</h3>
+            <p>Sumber informasi terpercaya seputar ras, perawatan, dan nutrisi kucing peliharaan.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="ras.html">Ras Kucing</a></li>
+                <li><a href="perawatan.html">Perawatan</a></li>
+                <li><a href="nutrisi.html">Nutrisi</a></li>
+                 <li class="footer-dropdown">
+            <button class="footer-dropdown-toggle">
+                Informasi ▾
+            </button>
+
+            <ul class="footer-dropdown-menu">
+                <li><a href="event.html">Event</a></li>
+                <li><a href="berita.html">Berita</a></li>
+            </ul>
+        </li>
+                
+            </ul>
+        </div>
+
+        <div class="footer-info">
+            <h4>Catpedia</h4>
+            <p>Website edukasi untuk pecinta kucing di Indonesia.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Catpedia — Dibuat dengan ❤️ untuk pecinta kucing</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+<script>
+document.getElementById("formNutrisi").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let nama = document.getElementById("nama").value;
+    let namaKucing = document.getElementById("namaKucing").value;
+    let usia = document.getElementById("usia").value;
+    let pesan = document.getElementById("pesan").value;
+
+    if (nama === "" || namaKucing === "" || usia === "" || pesan === "") {
+        alert("Semua field wajib diisi!");
+        return;
+    }
+
+    let nomorWA = "6289646452025"; 
+
+    let text = 
+    `Halo admin Catpedia,%0A
+Saya ingin konsultasi nutrisi.%0A
+Nama: ${nama}%0A
+Nama Kucing: ${namaKucing}%0A
+Usia: ${usia} bulan%0A
+Pertanyaan: ${pesan}`;
+
+    let url = `https://wa.me/${nomorWA}?text=${text}`;
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>

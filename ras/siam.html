@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kucing Siam – Catpedia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- CSS Khusus Halaman Ras -->
+    <style>
+        .ras-detail-container {
+            padding: 120px 20px 90px;
+            background: linear-gradient(180deg, #f8fafc, #eef2f7);
+            min-height: 100vh;
+        }
+
+        .ras-detail-grid {
+            max-width: 1250px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 50px;
+        }
+
+        /* ===== MAIN ===== */
+        .ras-main {
+            background: #ffffff;
+            border-radius: 26px;
+            padding: 45px;
+            box-shadow: 0 18px 45px rgba(0,0,0,0.12);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #ff6a00;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .ras-main h1 {
+            font-size: 2.7rem;
+            margin-bottom: 22px;
+            color: #0f172a;
+        }
+
+        .ras-image-box {
+            background: linear-gradient(135deg, #e0f2fe, #f1f5f9);
+            padding: 20px;
+            border-radius: 26px;
+            margin-bottom: 36px;
+        }
+
+        .ras-image-box img {
+            width: 100%;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .ras-image-box img:hover {
+            transform: scale(1.04);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+        }
+
+        .ras-section {
+            margin-top: 40px;
+        }
+
+        .ras-section h2 {
+            font-size: 1.55rem;
+            margin-bottom: 14px;
+            color: #0ea5e9;
+        }
+
+        .ras-section p {
+            line-height: 1.95;
+            color: #475569;
+            margin-bottom: 14px;
+            font-size: 1.03rem;
+        }
+
+        /* ===== SIDEBAR ===== */
+        .ras-sidebar {
+            background: #ffffff;
+            border-radius: 26px;
+            padding: 32px;
+            box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+            height: fit-content;
+        }
+
+        .ras-sidebar h3 {
+            text-align: center;
+            font-size: 1.55rem;
+            margin-bottom: 26px;
+            color: #0f172a;
+        }
+
+        .ras-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .ras-list li {
+            margin-bottom: 16px;
+        }
+
+        .ras-list a {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 18px 22px;
+            border-radius: 18px;
+            background: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .ras-list a:hover {
+            background: #e0f2fe;
+            color: #0284c7;
+            transform: translateX(8px);
+        }
+
+        @media (max-width: 900px) {
+            .ras-detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<nav class="main-nav">
+  <div class="nav-inner">
+    <div class="brand">Catpedia</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Beranda</a></li>
+      <li><a href="../ras.html">Ras Kucing</a></li>
+      <li><a href="../perawatan.html">Perawatan</a></li>
+      <li><a href="../nutrisi.html">Nutrisi</a></li>
+      <li class="nav-dropdown">
+        <a href="#">Informasi ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="../event.html">Event</a></li>
+          <li><a href="../berita.html" class="active">Berita</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<main class="ras-detail-container">
+
+    <div class="ras-detail-grid">
+
+        <!-- MAIN CONTENT -->
+        <article class="ras-main">
+            <a href="../ras.html" class="back-link">← Kembali ke Daftar Ras</a>
+
+            <h1>Kucing Siam</h1>
+
+            <div class="ras-image-box">
+                <img src="../images/siam.jpg"
+                     alt="Kucing Siam"
+                     onclick="toggleSound('../images/cat-meow-401729.mp3')">
+            </div>
+
+            <section class="ras-section">
+                <h2>Sejarah</h2>
+                <p>
+                    Kucing Siam berasal dari Thailand yang dahulu dikenal sebagai Siam. Ras ini
+                    telah dipelihara oleh keluarga kerajaan Thailand selama ratusan tahun dan
+                    dianggap sebagai kucing suci.
+                </p>
+                <p>
+                    Pada abad ke-19, kucing Siam mulai diperkenalkan ke Eropa dan Amerika,
+                    lalu dengan cepat menjadi salah satu ras kucing paling populer di dunia.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Ciri Fisik</h2>
+                <p>
+                    Kucing Siam memiliki tubuh ramping, kaki panjang, dan postur yang sangat elegan.
+                    Bulunya pendek, halus, dan memiliki pola warna khas (color point) di wajah,
+                    telinga, kaki, dan ekor.
+                </p>
+                <p>
+                    Mata biru cerah berbentuk almond menjadi salah satu daya tarik utama ras ini.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Karakter & Kepribadian</h2>
+                <p>
+                    Siam dikenal sebagai kucing yang sangat vokal dan ekspresif. Mereka sering
+                    "berbicara" dengan pemiliknya menggunakan suara yang khas.
+                </p>
+                <p>
+                    Ras ini sangat sosial, cerdas, dan aktif. Mereka tidak suka ditinggal sendirian
+                    terlalu lama dan senang berinteraksi dengan manusia maupun hewan lain.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Perawatan</h2>
+                <p>
+                    Perawatan kucing Siam tergolong mudah karena bulunya pendek dan jarang rontok.
+                    Menyisir seminggu sekali sudah cukup.
+                </p>
+                <p>
+                    Namun, mereka membutuhkan stimulasi mental berupa permainan dan interaksi
+                    rutin agar tidak merasa bosan atau stres.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Kesehatan</h2>
+                <p>
+                    Kucing Siam rentan terhadap masalah gigi, gangguan pernapasan, dan penyakit
+                    genetik tertentu jika tidak dirawat dengan baik.
+                </p>
+                <p>
+                    Dengan pola makan seimbang dan perawatan rutin, kucing Siam dapat hidup
+                    sehat hingga usia 15–20 tahun.
+                </p>
+            </section>
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside class="ras-sidebar">
+            <h3>Ras Kucing Lainnya</h3>
+            <ul class="ras-list">
+                <li><a href="persia.html">🐾 Persia</a></li>
+                <li><a href="maincone.html">🐾 Maine Coon</a></li>
+                <li><a href="ScottishFold.html">🐾 Scottish Fold</a></li>
+                <li><a href="bengal.html">🐾 Bengal</a></li>
+                <li><a href="Ragdoll.html">🐾 Ragdoll</a></li>
+                <li><a href="BritishShorthair.html">🐾 British Shorthair</a></li>
+                <li><a href="Sphynx.html">🐾 Sphynx</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <h3>🐾 Catpedia</h3>
+            <p>Sumber informasi terpercaya seputar ras, perawatan, dan nutrisi kucing peliharaan.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="../ras.html">Ras Kucing</a></li>
+                <li><a href="../perawatan.html">Perawatan</a></li>
+                <li><a href="../nutrisi.html">Nutrisi</a></li>
+               <li class="footer-dropdown">
+            <button class="footer-dropdown-toggle">
+                Informasi ▾
+            </button>
+
+            <ul class="footer-dropdown-menu">
+                <li><a href="../event.html">Event</a></li>
+                <li><a href="../berita.html">Berita</a></li>
+            </ul>
+        </li>
+                
+            </ul>
+        </div>
+
+        <div class="footer-info">
+            <h4>Catpedia</h4>
+            <p>Website edukasi untuk pecinta kucing di Indonesia.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Catpedia — Dibuat dengan ❤️ untuk pecinta kucing</p>
+    </div>
+</footer>
+<!-- AUDIO TOGGLE -->
+<script>
+let audio = null;
+
+function toggleSound(sound) {
+    if (!audio) {
+        audio = new Audio(sound);
+        audio.loop = true;
+        audio.play();
+    } else {
+        audio.pause();
+        audio.currentTime = 0;
+        audio = null;
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kucing Scottish Fold – Catpedia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS utama -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- CSS khusus halaman detail -->
+    <style>
+        .ras-detail-container {
+            padding: 120px 20px 80px;
+            background: linear-gradient(180deg, #f9fafb, #eef2f7);
+            min-height: 100vh;
+        }
+
+        .ras-detail-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 360px;
+            gap: 45px;
+        }
+
+        /* ===== MAIN ===== */
+        .ras-main {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 42px;
+            box-shadow: 0 18px 45px rgba(0,0,0,0.12);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 18px;
+            text-decoration: none;
+            color: #ff6a00;
+            font-weight: 600;
+        }
+
+        .ras-main h1 {
+            font-size: 2.6rem;
+            margin-bottom: 22px;
+            color: #0f172a;
+        }
+
+        .ras-image-wrapper {
+            background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+            padding: 18px;
+            border-radius: 22px;
+            margin-bottom: 34px;
+        }
+
+        .ras-image-wrapper img {
+            width: 100%;
+            border-radius: 18px;
+            cursor: pointer;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .ras-image-wrapper img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .ras-section {
+            margin-top: 36px;
+        }
+
+        .ras-section h2 {
+            font-size: 1.5rem;
+            margin-bottom: 14px;
+            color: #ff6a00;
+        }
+
+        .ras-section p {
+            line-height: 1.9;
+            color: #475569;
+            margin-bottom: 14px;
+            font-size: 1rem;
+        }
+
+        /* ===== SIDEBAR ===== */
+        .ras-sidebar {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+            height: fit-content;
+        }
+
+        .ras-sidebar h3 {
+            text-align: center;
+            margin-bottom: 24px;
+            font-size: 1.5rem;
+            color: #0f172a;
+        }
+
+        .ras-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .ras-list li {
+            margin-bottom: 16px;
+        }
+
+        .ras-list a {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px 20px;
+            border-radius: 16px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            text-decoration: none;
+            color: #1e293b;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .ras-list a:hover {
+            background: #ffedd5;
+            color: #ff6a00;
+            transform: translateX(8px);
+        }
+
+        @media (max-width: 900px) {
+            .ras-detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<nav class="main-nav">
+  <div class="nav-inner">
+    <div class="brand">Catpedia</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Beranda</a></li>
+      <li><a href="../ras.html">Ras Kucing</a></li>
+      <li><a href="../perawatan.html">Perawatan</a></li>
+      <li><a href="../nutrisi.html">Nutrisi</a></li>
+      <li class="nav-dropdown">
+        <a href="#">Informasi ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="../event.html">Event</a></li>
+          <li><a href="../berita.html" class="active">Berita</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+<main class="ras-detail-container">
+
+    <div class="ras-detail-grid">
+
+        <!-- KONTEN UTAMA -->
+        <article class="ras-main">
+            <a href="../ras.html" class="back-link">← Kembali ke Daftar Ras</a>
+
+            <h1>Kucing Scottish Fold</h1>
+
+            <div class="ras-image-wrapper">
+                <img src="../images/scottish fold.jpg"
+                     alt="Kucing Scottish Fold"
+                     onclick="playCatSound('../images/cat-meow-401729.mp3')">
+            </div>
+
+            <section class="ras-section">
+                <h2>Sejarah</h2>
+                <p>
+                    Kucing Scottish Fold berasal dari Skotlandia dan pertama kali ditemukan pada tahun 1960-an.
+                    Ciri khas telinga terlipatnya muncul akibat mutasi genetik alami yang kemudian
+                    dikembangkan melalui program pembiakan terkontrol.
+                </p>
+                <p>
+                    Sejak saat itu, Scottish Fold menjadi salah satu ras kucing paling populer di dunia
+                    karena penampilannya yang unik dan ekspresi wajahnya yang menggemaskan.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Ciri Fisik</h2>
+                <p>
+                    Ciri utama Scottish Fold adalah telinganya yang terlipat ke depan dan ke bawah,
+                    memberikan kesan wajah bulat seperti boneka.
+                </p>
+                <p>
+                    Tubuhnya berukuran sedang, dengan bulu pendek hingga medium yang lembut,
+                    mata besar berbentuk bulat, dan ekor proporsional.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Karakter & Kepribadian</h2>
+                <p>
+                    Scottish Fold dikenal sebagai kucing yang sangat lembut, manja, dan penyayang.
+                    Mereka senang berada di dekat manusia dan mudah membangun ikatan emosional.
+                </p>
+                <p>
+                    Ras ini tidak terlalu aktif, lebih suka bersantai, dan cocok untuk keluarga
+                    maupun pemilik yang menginginkan kucing dengan temperamen tenang.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Perawatan</h2>
+                <p>
+                    Perawatan Scottish Fold relatif mudah. Menyisir bulu satu hingga dua kali seminggu
+                    sudah cukup untuk menjaga kebersihannya.
+                </p>
+                <p>
+                    Kebersihan telinga perlu diperhatikan secara khusus karena bentuk telinga yang terlipat
+                    lebih rentan terhadap penumpukan kotoran.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Kesehatan</h2>
+                <p>
+                    Scottish Fold berisiko mengalami gangguan sendi dan tulang akibat gen telinga terlipat.
+                    Oleh karena itu, pemeriksaan rutin ke dokter hewan sangat disarankan.
+                </p>
+                <p>
+                    Dengan pola makan seimbang dan perawatan yang baik, Scottish Fold dapat hidup
+                    sehat dan bahagia hingga usia lanjut.
+                </p>
+            </section>
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside class="ras-sidebar">
+            <h3>Ras Kucing Lainnya</h3>
+            <ul class="ras-list">
+                <li><a href="persia.html">🐾 Persia</a></li>
+                <li><a href="maincone.html">🐾 Maine Coon</a></li>
+                <li><a href="siam.html">🐾 Siam</a></li>
+                <li><a href="bengal.html">🐾 Bengal</a></li>
+                <li><a href="Ragdoll.html">🐾 Ragdoll</a></li>
+                <li><a href="BritishShorthair.html">🐾 British Shorthair</a></li>
+                <li><a href="Sphynx.html">🐾 Sphynx</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <h3>🐾 Catpedia</h3>
+            <p>Sumber informasi terpercaya seputar ras, perawatan, dan nutrisi kucing peliharaan.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="../ras.html">Ras Kucing</a></li>
+                <li><a href="../perawatan.html">Perawatan</a></li>
+                <li><a href="../nutrisi.html">Nutrisi</a></li>
+               <li class="footer-dropdown">
+            <button class="footer-dropdown-toggle">
+                Informasi ▾
+            </button>
+
+            <ul class="footer-dropdown-menu">
+                <li><a href="../event.html">Event</a></li>
+                <li><a href="../berita.html">Berita</a></li>
+            </ul>
+        </li>
+                
+            </ul>
+        </div>
+
+        <div class="footer-info">
+            <h4>Catpedia</h4>
+            <p>Website edukasi untuk pecinta kucing di Indonesia.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Catpedia — Dibuat dengan ❤️ untuk pecinta kucing</p>
+    </div>
+</footer>
+
+
+<!-- AUDIO TOGGLE -->
+<script>
+let audio = null;
+
+function playCatSound(sound) {
+    if (!audio) {
+        audio = new Audio(sound);
+        audio.loop = true;
+        audio.play();
+    } else {
+        audio.pause();
+        audio.currentTime = 0;
+        audio = null;
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kucing Maine Coon – Catpedia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS utama -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- CSS khusus halaman detail ras -->
+    <style>
+        .ras-detail-container {
+            padding: 120px 20px 80px;
+            background: linear-gradient(180deg, #f8fafc, #eef2f7);
+            min-height: 100vh;
+        }
+
+        .ras-detail-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 45px;
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        .ras-main {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 40px;
+            box-shadow: 0 18px 45px rgba(0,0,0,0.12);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: #ff6a00;
+            font-weight: 600;
+        }
+
+        .ras-main h1 {
+            font-size: 2.6rem;
+            margin-bottom: 20px;
+            color: #0f172a;
+        }
+
+        .ras-image-wrapper {
+            background: #f1f5f9;
+            padding: 18px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+
+        .ras-image-wrapper img {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            cursor: pointer;
+            transition: transform 0.4s ease;
+        }
+
+        .ras-image-wrapper img:hover {
+            transform: scale(1.03);
+        }
+
+        .ras-section {
+            margin-top: 35px;
+        }
+
+        .ras-section h2 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #ff6a00;
+        }
+
+        .ras-section p {
+            line-height: 1.9;
+            color: #475569;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+
+        /* ===== SIDEBAR ===== */
+        .ras-sidebar {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 28px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+            height: fit-content;
+        }
+
+        .ras-sidebar h3 {
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+            color: #0f172a;
+            text-align: center;
+        }
+
+        .ras-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .ras-list li {
+            margin-bottom: 14px;
+        }
+
+        .ras-list a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 18px;
+            border-radius: 14px;
+            text-decoration: none;
+            color: #1e293b;
+            background: #f8fafc;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+        }
+
+        .ras-list a:hover {
+            background: #ffedd5;
+            color: #ff6a00;
+            transform: translateX(6px);
+        }
+
+        @media (max-width: 900px) {
+            .ras-detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<nav class="main-nav">
+  <div class="nav-inner">
+    <div class="brand">Catpedia</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Beranda</a></li>
+      <li><a href="../ras.html">Ras Kucing</a></li>
+      <li><a href="../perawatan.html">Perawatan</a></li>
+      <li><a href="../nutrisi.html">Nutrisi</a></li>
+      <li class="nav-dropdown">
+        <a href="#">Informasi ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="../event.html">Event</a></li>
+          <li><a href="../berita.html" class="active">Berita</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<main class="ras-detail-container">
+
+    <div class="ras-detail-grid">
+
+        <!-- KONTEN UTAMA -->
+        <article class="ras-main">
+            <a href="../ras.html" class="back-link">← Kembali ke Daftar Ras</a>
+
+            <h1>Kucing Maine Coon</h1>
+
+            <div class="ras-image-wrapper">
+                <img src="../images/maincone.jpg"
+                     alt="Kucing Maine Coon"
+                     onclick="playCatSound('../images/cat-meow-401729.mp3')">
+            </div>
+
+            <section class="ras-section">
+                <h2>Sejarah</h2>
+                <p>
+                    Kucing Maine Coon berasal dari negara bagian Maine, Amerika Serikat, dan dikenal
+                    sebagai salah satu ras kucing tertua di Amerika Utara. Asal-usulnya masih menjadi
+                    perdebatan, namun banyak yang percaya bahwa ras ini merupakan hasil persilangan
+                    antara kucing domestik dengan kucing berbulu panjang yang dibawa oleh pelaut Eropa.
+                </p>
+                <p>
+                    Karena kemampuannya bertahan hidup di iklim dingin, Maine Coon berkembang menjadi
+                    kucing yang kuat, cerdas, dan memiliki bulu tebal sebagai perlindungan alami.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Ciri Fisik</h2>
+                <p>
+                    Maine Coon dikenal sebagai salah satu ras kucing terbesar di dunia. Tubuhnya panjang,
+                    berotot, dan kokoh, dengan ekor panjang dan berbulu lebat menyerupai ekor rakun.
+                </p>
+                <p>
+                    Mereka memiliki telinga besar dengan jumbai rambut di ujungnya, mata lebar yang
+                    ekspresif, serta bulu semi-panjang yang tahan air.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Karakter & Kepribadian</h2>
+                <p>
+                    Meskipun bertubuh besar, Maine Coon terkenal sangat ramah dan penyayang. Mereka
+                    cerdas, mudah beradaptasi, dan senang berinteraksi dengan manusia maupun hewan lain.
+                </p>
+                <p>
+                    Ras ini sering dijuluki sebagai “gentle giant” karena sifatnya yang lembut,
+                    sabar, dan jarang agresif.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Perawatan</h2>
+                <p>
+                    Perawatan Maine Coon relatif mudah meskipun memiliki bulu panjang. Menyisir bulu
+                    2–3 kali seminggu cukup untuk mencegah kusut dan hairball.
+                </p>
+                <p>
+                    Mereka juga membutuhkan ruang bermain yang cukup karena aktif dan suka memanjat.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Kesehatan</h2>
+                <p>
+                    Maine Coon berpotensi mengalami penyakit genetik seperti hypertrophic cardiomyopathy (HCM)
+                    dan gangguan sendi. Pemeriksaan kesehatan rutin sangat dianjurkan.
+                </p>
+                <p>
+                    Pola makan seimbang dan aktivitas fisik yang cukup akan membantu menjaga
+                    kesehatannya dalam jangka panjang.
+                </p>
+            </section>
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside class="ras-sidebar">
+            <h3>Ras Kucing Lainnya</h3>
+            <ul class="ras-list">
+                <li><a href="persia.html">🐾 Persia</a></li>
+                <li><a href="siam.html">🐾 Siam</a></li>
+                <li><a href="bengal.html">🐾 Bengal</a></li>
+                <li><a href="Ragdoll.html">🐾 Ragdoll</a></li>
+                <li><a href="Sphynx.html">🐾 Sphynx</a></li>
+                <li><a href="BritishShorthair.html">🐾 British Shorthair</a></li>
+                <li><a href="ScottishFold.html">🐾 Scottish Fold</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <h3>🐾 Catpedia</h3>
+            <p>Sumber informasi terpercaya seputar ras, perawatan, dan nutrisi kucing peliharaan.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="../ras.html">Ras Kucing</a></li>
+                <li><a href="../perawatan.html">Perawatan</a></li>
+                <li><a href="../nutrisi.html">Nutrisi</a></li>
+               <li class="footer-dropdown">
+            <button class="footer-dropdown-toggle">
+                Informasi ▾
+            </button>
+
+            <ul class="footer-dropdown-menu">
+                <li><a href="../event.html">Event</a></li>
+                <li><a href="../berita.html">Berita</a></li>
+            </ul>
+        </li>
+                
+            </ul>
+        </div>
+
+        <div class="footer-info">
+            <h4>Catpedia</h4>
+            <p>Website edukasi untuk pecinta kucing di Indonesia.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Catpedia — Dibuat dengan ❤️ untuk pecinta kucing</p>
+    </div>
+</footer>
+
+<script>
+let audio = null;
+
+function playCatSound(sound) {
+    if (!audio) {
+        audio = new Audio(sound);
+        audio.loop = true;
+        audio.play();
+    } else {
+        audio.pause();
+        audio.currentTime = 0;
+        audio = null;
+    }
+}
+</script>
+
+</body>
+</html>

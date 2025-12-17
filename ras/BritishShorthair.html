@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>British Shorthair – Catpedia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS utama -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- CSS khusus halaman ras -->
+    <style>
+        
+        .ras-detail-container {
+            flex: 1;
+            padding: 120px 20px 80px;
+            background: linear-gradient(180deg, #f8fafc, #eef2f7);
+        }
+
+        .ras-detail-grid {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 340px;
+            gap: 40px;
+        }
+
+        .ras-main {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 34px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 18px;
+            color: #ff6a00;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .ras-main h1 {
+            font-size: 2.5rem;
+            margin-bottom: 18px;
+            color: #0f172a;
+        }
+
+        .ras-main img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 18px;
+            margin-bottom: 28px;
+            cursor: pointer;
+            transition: transform .3s;
+        }
+
+        .ras-main img:hover {
+            transform: scale(1.02);
+        }
+
+        .ras-section {
+            margin-top: 30px;
+        }
+
+        .ras-section h2 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #ff6a00;
+        }
+
+        .ras-section p {
+            line-height: 1.9;
+            color: #475569;
+            margin-bottom: 12px;
+        }
+
+        /* SIDEBAR */
+        .ras-sidebar {
+            background: #ffffff;
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 0 18px 45px rgba(0,0,0,0.12);
+            height: fit-content;
+        }
+
+        .ras-sidebar h3 {
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            color: #0f172a;
+            text-align: center;
+        }
+
+        .ras-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .ras-list li {
+            margin-bottom: 14px;
+        }
+
+        .ras-list a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 18px;
+            border-radius: 14px;
+            background: #f1f5f9;
+            color: #1e293b;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all .3s;
+        }
+
+        .ras-list a:hover {
+            background: linear-gradient(135deg, #ffedd5, #ffe4cc);
+            color: #ff6a00;
+            transform: translateX(6px);
+        }
+
+        @media (max-width: 900px) {
+            .ras-detail-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .ras-main img {
+                height: 260px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="main-nav">
+  <div class="nav-inner">
+    <div class="brand">Catpedia</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Beranda</a></li>
+      <li><a href="../ras.html" class="active">Ras Kucing</a></li>
+      <li><a href="../perawatan.html">Perawatan</a></li>
+      <li><a href="../nutrisi.html">Nutrisi</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="ras-detail-container">
+
+    <div class="ras-detail-grid">
+
+        <!-- KONTEN UTAMA -->
+        <article class="ras-main">
+            <a href="../ras.html" class="back-link">← Kembali ke Daftar Ras</a>
+
+            <h1>British Shorthair</h1>
+
+            <img src="../images/british.jpg"
+                 alt="British Shorthair"
+                 onclick="toggleCatSound('../images/cat-sound.mp4')">
+
+            <section class="ras-section">
+                <h2>Sejarah</h2>
+                <p>
+                    British Shorthair merupakan salah satu ras kucing tertua di dunia yang berasal dari Inggris.
+                    Nenek moyangnya diyakini dibawa oleh tentara Romawi ke Britania untuk mengendalikan populasi tikus.
+                </p>
+                <p>
+                    Ras ini kemudian berkembang secara alami dan dikenal luas karena ketahanan fisiknya,
+                    struktur tubuh yang kokoh, serta sifatnya yang tenang dan bersahabat.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Ciri Fisik</h2>
+                <p>
+                    British Shorthair memiliki tubuh berotot dan padat dengan dada lebar.
+                    Kepalanya bulat besar, pipi tembam, serta mata besar yang memberikan ekspresi menggemaskan.
+                </p>
+                <p>
+                    Bulunya pendek, sangat tebal, dan terasa seperti beludru.
+                    Warna paling terkenal adalah abu-abu kebiruan (British Blue),
+                    namun tersedia dalam berbagai warna dan pola.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Karakter & Perilaku</h2>
+                <p>
+                    Ras ini dikenal tenang, mandiri, dan tidak terlalu vokal.
+                    British Shorthair menyukai perhatian, tetapi tidak terlalu suka digendong berlebihan.
+                </p>
+                <p>
+                    Cocok untuk keluarga maupun pemilik yang sibuk karena mereka tidak menuntut perhatian terus-menerus,
+                    namun tetap setia dan penyayang.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Perawatan</h2>
+                <p>
+                    Perawatan British Shorthair tergolong mudah.
+                    Cukup menyisir bulu 1–2 kali seminggu untuk mengurangi bulu rontok.
+                </p>
+                <p>
+                    Perlu diperhatikan pola makan karena ras ini cenderung mudah mengalami obesitas
+                    jika kurang aktivitas.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Kesehatan</h2>
+                <p>
+                    British Shorthair umumnya sehat, namun dapat rentan terhadap penyakit jantung
+                    seperti Hypertrophic Cardiomyopathy (HCM).
+                </p>
+                <p>
+                    Dengan perawatan dan nutrisi yang baik, ras ini dapat hidup hingga 12–20 tahun.
+                </p>
+            </section>
+
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside class="ras-sidebar">
+            <h3>Ras Kucing Lainnya</h3>
+            <ul class="ras-list">
+                <li><a href="persia.html">🐾 Persia</a></li>
+                <li><a href="maincone.html">🐾 Maine Coon</a></li>
+                <li><a href="siam.html">🐾 Siam</a></li>
+                <li><a href="bengal.html">🐾 Bengal</a></li>
+                <li><a href="Ragdoll.html">🐾 Ragdoll</a></li>
+                <li><a href="Sphynx.html">🐾 Sphynx</a></li>
+                <li><a href="ScottishFold.html">🐾 Scottish Fold</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+</main>
+
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <h3>🐾 Catpedia</h3>
+            <p>Sumber informasi terpercaya seputar ras, perawatan, dan nutrisi kucing peliharaan.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="../ras.html">Ras Kucing</a></li>
+                <li><a href="../perawatan.html">Perawatan</a></li>
+                <li><a href="../nutrisi.html">Nutrisi</a></li>
+               <li class="footer-dropdown">
+            <button class="footer-dropdown-toggle">
+                Informasi ▾
+            </button>
+
+            <ul class="footer-dropdown-menu">
+                <li><a href="../event.html">Event</a></li>
+                <li><a href="../berita.html">Berita</a></li>
+            </ul>
+        </li>
+                
+            </ul>
+        </div>
+
+        <div class="footer-info">
+            <h4>Catpedia</h4>
+            <p>Website edukasi untuk pecinta kucing di Indonesia.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Catpedia — Dibuat dengan ❤️ untuk pecinta kucing</p>
+    </div>
+</footer>
+
+<!-- AUDIO TOGGLE -->
+<script>
+let catAudio = null;
+
+function toggleCatSound(sound) {
+    if (!catAudio) {
+        catAudio = new Audio(sound);
+        catAudio.loop = true;
+        catAudio.play();
+    } else {
+        catAudio.pause();
+        catAudio.currentTime = 0;
+        catAudio = null;
+    }
+}
+</script>
+
+</body>
+</html>

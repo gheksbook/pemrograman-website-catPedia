@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kucing Bengal – Catpedia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        
+        .ras-detail-container {
+            padding: 120px 20px 90px;
+            background: linear-gradient(180deg, #fff7ed, #fef3c7);
+            min-height: 100vh;
+        }
+
+        .ras-detail-grid {
+            max-width: 1250px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 50px;
+        }
+
+        /* ===== MAIN ===== */
+        .ras-main {
+            background: #ffffff;
+            border-radius: 26px;
+            padding: 45px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.14);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #d97706;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .ras-main h1 {
+            font-size: 2.7rem;
+            margin-bottom: 22px;
+            color: #78350f;
+        }
+
+        .ras-image-box {
+            background: linear-gradient(135deg, #fde68a, #fef3c7);
+            padding: 20px;
+            border-radius: 26px;
+            margin-bottom: 36px;
+        }
+
+        .ras-image-box img {
+            width: 100%;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .ras-image-box img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 18px 45px rgba(0,0,0,0.3);
+        }
+
+        .ras-section {
+            margin-top: 40px;
+        }
+
+        .ras-section h2 {
+            font-size: 1.6rem;
+            margin-bottom: 14px;
+            color: #b45309;
+        }
+
+        .ras-section p {
+            line-height: 2;
+            color: #44403c;
+            margin-bottom: 14px;
+            font-size: 1.05rem;
+        }
+
+        /* ===== SIDEBAR ===== */
+        .ras-sidebar {
+            background: #ffffff;
+            border-radius: 26px;
+            padding: 32px;
+            box-shadow: 0 18px 45px rgba(0,0,0,0.14);
+            height: fit-content;
+        }
+
+        .ras-sidebar h3 {
+            text-align: center;
+            font-size: 1.6rem;
+            margin-bottom: 26px;
+            color: #78350f;
+        }
+
+        .ras-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .ras-list li {
+            margin-bottom: 16px;
+        }
+
+        .ras-list a {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 18px 22px;
+            border-radius: 18px;
+            background: #fef3c7;
+            border: 1px solid #fde68a;
+            text-decoration: none;
+            color: #78350f;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .ras-list a:hover {
+            background: #fde68a;
+            transform: translateX(8px);
+        }
+
+        @media (max-width: 900px) {
+            .ras-detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<nav class="main-nav">
+  <div class="nav-inner">
+    <div class="brand">Catpedia</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Beranda</a></li>
+      <li><a href="../ras.html">Ras Kucing</a></li>
+      <li><a href="../perawatan.html">Perawatan</a></li>
+      <li><a href="../nutrisi.html">Nutrisi</a></li>
+      <li class="nav-dropdown">
+        <a href="#">Informasi ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="../event.html">Event</a></li>
+          <li><a href="../berita.html" class="active">Berita</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<main class="ras-detail-container">
+    <div class="ras-detail-grid">
+
+        <!-- MAIN -->
+        <article class="ras-main">
+            <a href="../ras.html" class="back-link">← Kembali ke Daftar Ras</a>
+
+            <h1>Kucing Bengal</h1>
+
+            <div class="ras-image-box">
+                <img src="../images/bengal.jpg"
+                     alt="Kucing Bengal"
+                     onclick="toggleSound('../images/cat-growl.mp3')">
+            </div>
+
+            <section class="ras-section">
+                <h2>Asal Usul</h2>
+                <p>
+                    Kucing Bengal merupakan hasil persilangan antara kucing domestik dan
+                    Asian Leopard Cat. Tujuan pengembangannya adalah menciptakan kucing
+                    rumahan dengan penampilan liar namun tetap jinak.
+                </p>
+                <p>
+                    Ras ini mulai dikenal luas sejak akhir abad ke-20 dan langsung menarik
+                    perhatian karena corak bulunya yang menyerupai macan tutul.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Ciri Fisik</h2>
+                <p>
+                    Bengal memiliki tubuh atletis, berotot, dan sangat proporsional.
+                    Bulunya pendek, padat, dan mengilap dengan pola roset atau marbled
+                    yang eksotis.
+                </p>
+                <p>
+                    Mata besar dan ekspresif, serta ekor yang tebal di bagian pangkal,
+                    memperkuat kesan liar pada ras ini.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Karakter & Perilaku</h2>
+                <p>
+                    Bengal adalah kucing yang sangat aktif, cerdas, dan penuh rasa ingin tahu.
+                    Mereka senang memanjat, berlari, dan bermain interaktif.
+                </p>
+                <p>
+                    Tidak seperti kucing pada umumnya, Bengal dikenal menyukai air dan
+                    sering tertarik bermain di dekat wastafel atau kolam.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Perawatan</h2>
+                <p>
+                    Perawatan bulu Bengal cukup mudah karena bulunya pendek dan jarang kusut.
+                    Menyisir seminggu sekali sudah lebih dari cukup.
+                </p>
+                <p>
+                    Namun, mereka membutuhkan banyak aktivitas fisik dan mainan untuk
+                    menjaga keseimbangan mental dan emosionalnya.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Kesehatan</h2>
+                <p>
+                    Bengal umumnya sehat, namun dapat rentan terhadap masalah jantung
+                    (HCM) dan gangguan pencernaan bila pola makan tidak dijaga.
+                </p>
+                <p>
+                    Dengan nutrisi berkualitas dan pemeriksaan rutin, Bengal dapat hidup
+                    sehat hingga usia 14–18 tahun.
+                </p>
+            </section>
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside class="ras-sidebar">
+            <h3>Ras Kucing Lainnya</h3>
+            <ul class="ras-list">
+                <li><a href="persia.html">🐾 Persia</a></li>
+                <li><a href="siam.html">🐾 Siam</a></li>
+                <li><a href="maincone.html">🐾 Maine Coon</a></li>
+                <li><a href="ScottishFold.html">🐾 Scottish Fold</a></li>
+                <li><a href="Ragdoll.html">🐾 Ragdoll</a></li>
+                <li><a href="BritishShorthair.html">🐾 British Shorthair</a></li>
+            </ul>
+        </aside>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <h3>🐾 Catpedia</h3>
+            <p>Sumber informasi terpercaya seputar ras, perawatan, dan nutrisi kucing peliharaan.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="ras.html">Ras Kucing</a></li>
+                <li><a href="perawatan.html">Perawatan</a></li>
+                <li><a href="nutrisi.html">Nutrisi</a></li>
+               <li class="footer-dropdown">
+            <button class="footer-dropdown-toggle">
+                Informasi ▾
+            </button>
+
+            <ul class="footer-dropdown-menu">
+                <li><a href="event.html">Event</a></li>
+                <li><a href="berita.html">Berita</a></li>
+            </ul>
+        </li>
+                
+            </ul>
+        </div>
+
+        <div class="footer-info">
+            <h4>Catpedia</h4>
+            <p>Website edukasi untuk pecinta kucing di Indonesia.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Catpedia — Dibuat dengan ❤️ untuk pecinta kucing</p>
+    </div>
+</footer>
+
+<script>
+let audio = null;
+
+function toggleSound(sound) {
+    if (!audio) {
+        audio = new Audio(sound);
+        audio.loop = true;
+        audio.play();
+    } else {
+        audio.pause();
+        audio.currentTime = 0;
+        audio = null;
+    }
+}
+</script>
+
+</body>
+</html>

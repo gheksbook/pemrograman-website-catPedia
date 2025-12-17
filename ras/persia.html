@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kucing Persia – Catpedia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS utama -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- CSS khusus halaman detail ras -->
+    <style>
+       /* ===== HALAMAN DETAIL RAS ===== */
+.ras-detail-container {
+    padding: 130px 20px 90px;
+    background: linear-gradient(180deg, #f8fafc, #eef2f7);
+    min-height: 100%;
+}
+
+/* GRID */
+.ras-detail-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 340px; /* SIDEBAR LEBIH BESAR */
+    gap: 45px;
+}
+
+/* ===== KONTEN UTAMA ===== */
+.ras-main {
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 35px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+}
+
+.ras-main img {
+    width: 100%;
+    height: 700px;
+    border-radius: 18px;
+    margin-bottom: 22px;
+    cursor: pointer;
+    transition: transform .4s ease;
+}
+
+.ras-main img:hover {
+    transform: scale(1.02);
+}
+
+.ras-main h1 {
+    font-size: 2.5rem;
+    margin-bottom: 12px;
+    color: #0f172a;
+}
+
+/* SECTION */
+.ras-section {
+    margin-top: 30px;
+}
+
+.ras-section h2 {
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+    color: #ff6a00;
+}
+
+.ras-section p {
+    line-height: 1.9;
+    font-size: 1.05rem;
+    color: #475569;
+}
+
+/* BACK LINK */
+.back-link {
+    display: inline-block;
+    margin-bottom: 18px;
+    text-decoration: none;
+    color: #ff6a00;
+    font-weight: 600;
+}
+
+/* ===== SIDEBAR ===== */
+.ras-sidebar {
+    background: linear-gradient(180deg, #ffffff, #f8fafc);
+    border-radius: 24px;
+    padding: 26px 24px 30px;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+    height: fit-content;
+    position: sticky;
+    top: 110px;
+}
+
+.ras-sidebar h3 {
+    font-size: 1.5rem; /* LEBIH BESAR */
+    margin-bottom: 22px;
+    color: #0f172a;
+    text-align: center;
+}
+
+/* LIST */
+.ras-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.ras-list li {
+    margin-bottom: 14px;
+}
+
+/* LINK CARD */
+.ras-list a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #1e293b;
+    background: #f1f5f9;
+    transition: all 0.35s ease;
+    box-shadow: inset 0 0 0 1px #e2e8f0;
+}
+
+.ras-list a:hover {
+    background: linear-gradient(90deg, #ffedd5, #fff7ed);
+    color: #ff6a00;
+    transform: translateX(6px);
+    box-shadow: 0 12px 25px rgba(255,106,0,0.25);
+}
+
+/* AKTIF (HALAMAN SAAT INI) */
+.ras-list a.active {
+    background: linear-gradient(90deg, #ff914d, #ff6a00);
+    color: #ffffff;
+    box-shadow: 0 14px 30px rgba(255,106,0,0.35);
+}
+.ras-image {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Efek saat suara aktif */
+.ras-image.playing {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(255, 106, 0, 0.6);
+    border-radius: 14px;
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .ras-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ras-sidebar {
+        position: relative;
+        top: auto;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<nav class="main-nav">
+  <div class="nav-inner">
+    <div class="brand">Catpedia</div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Beranda</a></li>
+      <li><a href="../ras.html">Ras Kucing</a></li>
+      <li><a href="../perawatan.html">Perawatan</a></li>
+      <li><a href="../nutrisi.html">Nutrisi</a></li>
+      <li class="nav-dropdown">
+        <a href="#">Informasi ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="../event.html">Event</a></li>
+          <li><a href="../berita.html" class="active">Berita</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<main class="ras-detail-container">
+
+    <div class="ras-detail-grid">
+
+        <!-- KONTEN UTAMA -->
+        <article class="ras-main">
+            <a href="../ras.html" class="back-link">← Kembali ke Daftar Ras</a>
+
+            <h1>Kucing Persia</h1>
+
+            <img src="../images/persia.jpg"
+        class="ras-image"
+        onclick="toggleCatSound('../images/cat-meow-401729.mp3', this)"
+        alt="Kucing Persia">
+
+            <section class="ras-section">
+                <h2>Sejarah</h2>
+                <p>
+                    Kucing Persia berasal dari wilayah Persia (Iran) dan telah dikenal sejak abad ke-17.
+                    Ras ini kemudian dikembangkan di Eropa dan Amerika hingga memiliki ciri khas wajah
+                    datar dan bulu panjang yang anggun.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Ciri Fisik</h2>
+                <p>
+                    Kucing Persia memiliki bulu panjang dan tebal, wajah bulat dengan hidung pesek,
+                    mata besar, serta tubuh pendek dan berisi.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Karakter & Perilaku</h2>
+                <p>
+                    Persia dikenal tenang, manja, dan penyayang. Mereka tidak terlalu aktif dan
+                    lebih menyukai lingkungan rumah yang tenang dan nyaman.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Perawatan</h2>
+                <p>
+                    Membutuhkan perawatan bulu harian agar tidak kusut, pembersihan mata secara rutin,
+                    serta lingkungan yang bersih.
+                </p>
+            </section>
+
+            <section class="ras-section">
+                <h2>Kesehatan</h2>
+                <p>
+                    Rentan terhadap gangguan pernapasan, masalah mata, dan penyakit ginjal.
+                    Pemeriksaan rutin ke dokter hewan sangat dianjurkan.
+                </p>
+            </section>
+        </article>
+
+        <!-- SIDEBAR -->
+        <aside class="ras-sidebar">
+            <h3>Ras Kucing Lainnya</h3>
+            <ul class="ras-list">
+                <li><a href="maincone.html">🐾 Maine Coon</a></li>
+                <li><a href="siam.html">🐾 Siam</a></li>
+                <li><a href="bengal.html">🐾 Bengal</a></li>
+                <li><a href="Ragdoll.html">🐾 Ragdoll</a></li>
+                <li><a href="Sphynx.html">🐾 Sphynx</a></li>
+                <li><a href="BritishShorthair.html">🐾 British Shorthair</a></li>
+                <li><a href="ScottishFold.html">🐾 Scottish Fold</a></li>
+            </ul>
+        </aside>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <h3>🐾 Catpedia</h3>
+            <p>Sumber informasi terpercaya seputar ras, perawatan, dan nutrisi kucing peliharaan.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navigasi</h4>
+            <ul>
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="../ras.html">Ras Kucing</a></li>
+                <li><a href="../perawatan.html">Perawatan</a></li>
+                <li><a href="../nutrisi.html">Nutrisi</a></li>
+               <li class="footer-dropdown">
+            <button class="footer-dropdown-toggle">
+                Informasi ▾
+            </button>
+
+            <ul class="footer-dropdown-menu">
+                <li><a href="../event.html">Event</a></li>
+                <li><a href="../berita.html">Berita</a></li>
+            </ul>
+        </li>
+                
+            </ul>
+        </div>
+
+        <div class="footer-info">
+            <h4>Catpedia</h4>
+            <p>Website edukasi untuk pecinta kucing di Indonesia.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Catpedia — Dibuat dengan ❤️ untuk pecinta kucing</p>
+    </div>
+</footer>
+
+<!-- AUDIO JS -->
+<script>
+let catAudio = null;
+let isPlaying = false;
+
+function toggleCatSound(sound, imgEl) {
+
+    // Kalau sedang play → STOP
+    if (isPlaying && catAudio) {
+        catAudio.pause();
+        catAudio.currentTime = 0;
+        isPlaying = false;
+
+        imgEl.classList.remove("playing");
+        return;
+    }
+
+    // Kalau belum play → PLAY
+    catAudio = new Audio(sound);
+    catAudio.play();
+    isPlaying = true;
+
+    imgEl.classList.add("playing");
+
+    // Saat audio selesai → reset
+    catAudio.onended = () => {
+        isPlaying = false;
+        imgEl.classList.remove("playing");
+    };
+}
+
+</script>
+
+</body>
+</html>
